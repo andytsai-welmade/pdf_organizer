@@ -1,10 +1,10 @@
 # PDF Organizer — Modular Python Desktop Application
 
 [![PyPI Python Version](https://img.shields.io/pypi/pyversions/3.14.10)](https://www.python.org/downloads/)
-[![Resume](https://img.shields.io/badge/User_Guide-PDF-FF5555?style=flat&logo=adobe-acrobat-reader&logoColor=white)](media/PDF_Organizer_User_Guide.pdf)
+[![User Guide](https://img.shields.io/badge/User_Guide-PDF-FF5555?style=flat&logo=adobe-acrobat-reader&logoColor=white)](./media/PDF_Organizer_User_Guide.pdf)
 
 
-One scanned PDF page becomes one output PDF, named from an Excel product database. For step-by-step instructions on using PDF Organizer,please refer to the [User Guide](media/PDF_Organizer_User_Guide.pdf).
+One scanned PDF page becomes one output PDF, named from an Excel product database. For step-by-step instructions on using PDF Organizer,please refer to the [User Guide](./media/PDF_Organizer_User_Guide.pdf).
 
 ## Project layout
 
