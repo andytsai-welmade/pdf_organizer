@@ -1,9 +1,10 @@
 # PDF Organizer — Modular Python Desktop Application
 
 [![PyPI Python Version](https://img.shields.io/pypi/pyversions/3.14.10)](https://www.python.org/downloads/)
+[![Resume](https://img.shields.io/badge/User_Guide-PDF-FF5555?style=flat&logo=adobe-acrobat-reader&logoColor=white)](media/PDF_Organizer_User_Guide.pdf)
 
 
-One scanned PDF page becomes one output PDF, named from an Excel product database.
+One scanned PDF page becomes one output PDF, named from an Excel product database. For step-by-step instructions on using PDF Organizer,please refer to the [User Guide](media/PDF_Organizer_User_Guide.pdf).
 
 ## Project layout
 
@@ -64,6 +65,68 @@ python -m PyInstaller --noconfirm --clean --onedir --windowed --name PDF_Organiz
 ```
 The exported file can be find in `.\dist\PDF_Orginizer\PDF_Orginizer.exe`
 
+## Build Windows Executable
+
+This project uses PyInstaller to package the Python application into a standalone Windows desktop application.
+
+### Prerequisites
+
+- Windows 10/11
+- Python installed (for building only)
+- Internet access for the initial dependency installation
+
+### Build the application
+
+Open PowerShell in the project root directory and run:
+
+```powershell
+.\build_windows.bat
+```
+
+The script automatically:
+
+1. Creates a `.venv` virtual environment if necessary.
+2. Installs the dependencies listed in `requirements.txt` and PyInstaller.
+3. Builds the application using PyInstaller in `--onedir` mode.
+
+### Output location
+
+After a successful build:
+
+```text
+dist/
+└── PDF_Organizer/
+    ├── PDF_Organizer.exe
+    └── _internal/
+```
+
+Launch the application using:
+
+```powershell
+.\dist\PDF_Organizer\PDF_Organizer.exe
+```
+
+### Distributing the application
+
+To distribute the application to another Windows computer:
+
+1. Compress the entire `dist/PDF_Organizer/` folder into a ZIP file.
+2. Transfer the ZIP file to the target computer.
+3. Extract the ZIP file.
+4. Double-click `PDF_Organizer.exe`.
+
+**Important:** Do not distribute the `.exe` alone. The `_internal` folder contains dependencies required for the application to run.
+
+The target computer does not need Python installed.
+
+### Notes
+
+- Build the executable on Windows.
+- Rebuild after making changes to the source code.
+- The generated `build/` and `dist/` directories are excluded from Git.
+- Test the executable on another Windows computer before distributing it.
+- Follow company IT policies when installing or distributing internal applications.
+
 ## Excel format
 
 Use the first worksheet with **column A = Product Code** and **column B = Product Name**. A header is optional. Set column A's format to **Text** before entering codes such as `1.10`.
@@ -80,7 +143,7 @@ Use the first worksheet with **column A = Product Code** and **column B = Produc
 3. Choose an output folder.
 4. Configure items' numbers and names (using the excel form)
 4. For each page, search for products, enter quantities, set month/year, then select **Save & Continue**.
-5. The resulting filename looks like `1.11x1, 2.3x2, Oct.2026.pdf`.
+5. The resulting filename looks like `1.11x1, 2.3x2, Oct 2026.pdf`.
 
 Existing output files are not silently overwritten. If you rename a previously exported page, the old export is retained and you are notified. The original scanned PDF is never modified.
 
@@ -91,9 +154,10 @@ Existing output files are not silently overwritten. If you rename a previously e
 
 | Versions | Feature | Files to modify | Status |
 |---|---|---|---|
-| v1.0 | Remember previous selected date | `main_window.py`: `save_and_continue()` | <b>Done</b> |
-| v1.0 | Modify filename in UI |  | <b>Done</b> |
-| v1.0 | Manage accident closes (close/open another file) after some saves | | <b>Not Started</b> |
+| V1.0.1 | Create User_guide.pdf |  | Pending |
+| v1.0.2 | Remember previous selected date | `main_window.py`: `save_and_continue()` | <b>Done</b> |
+| v1.0.2 | Modify filename in UI |  | <b>Done</b> |
+| v1.0.2 | Manage accident closes (close/open another file) after some saves | | <b>Not Started</b> |
 | v1.1 | Import expected item quantity | `excel_handler.py`, `excel_config_dialog.py` | <b>Not started</b> |
 | v1.1 | Show quatity warning to user | 	New `quantity_validator.py`, `main_window.py`, tests\ | <b>Not started</b> |
 | v1.2 | Delete wrong files (add review mode, overwrite filenames saved) |  | <b>Not started</b> |

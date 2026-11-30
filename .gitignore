@@ -16,6 +16,7 @@ env/
 build/
 dist/
 *.spec
+*.docx
 
 # Generated PDF files
 output/*
@@ -29,3 +30,6 @@ data/*
 *.tmp
 *.log
 ~$*.xlsx
+
+# media
+images/
