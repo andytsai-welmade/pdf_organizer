@@ -108,6 +108,11 @@ The script automatically:
 2. Installs the dependencies listed in `requirements.txt` and PyInstaller.
 3. Builds the application using PyInstaller in `--onedir` mode.
 
+Create the release `.zip` file
+```powershell
+tar.exe -a -cf PDF_Organizer_vx.x.x_Windows.zip -C dist PDF_Organizer
+```
+
 ### Output location
 
 After a successful build:
@@ -125,19 +130,6 @@ Launch the application using:
 .\dist\PDF_Organizer\PDF_Organizer.exe
 ```
 
-### Distributing the application
-
-To distribute the application to another Windows computer:
-
-1. Compress the entire `dist/PDF_Organizer/` folder into a ZIP file.
-2. Transfer the ZIP file to the target computer.
-3. Extract the ZIP file.
-4. Double-click `PDF_Organizer.exe`.
-
-**Important:** Do not distribute the `.exe` alone. The `_internal` folder contains dependencies required for the application to run.
-
-The target computer does not need Python installed.
-
 ### Notes
 
 - Build the executable on Windows.
@@ -146,7 +138,7 @@ The target computer does not need Python installed.
 - Test the executable on another Windows computer before distributing it.
 - Follow company IT policies when installing or distributing internal applications.
 
-## Excel format
+<!-- ## Excel format
 
 Use the first worksheet with **column A = Product Code** and **column B = Product Name**. A header is optional. Set column A's format to **Text** before entering codes such as `1.10`.
 
@@ -164,7 +156,7 @@ Use the first worksheet with **column A = Product Code** and **column B = Produc
 4. For each page, search for products, enter quantities, set month/year, then select **Save & Continue**.
 5. The resulting filename looks like `1.11x1, 2.3x2, Oct 2026.pdf`.
 
-Existing output files are not silently overwritten. If you rename a previously exported page, the old export is retained and you are notified. The original scanned PDF is never modified.
+Existing output files are not silently overwritten. If you rename a previously exported page, the old export is retained and you are notified. The original scanned PDF is never modified. -->
 
 
 ## Upgrade Priority
@@ -177,20 +169,21 @@ Existing output files are not silently overwritten. If you rename a previously e
 | v1.0.0 | Remember previous selected date | `main_window.py`: `save_and_continue()` | <b>Done</b> |
 | v1.0.0 | Modify filename in UI |  | <b>Done</b> |
 | v1.0.1 | Manage accident closes (close/open another file) after some saves | | <b>Not Started</b> |
+| v1.0.1 | Select starting/ending page for the PDF |  | <b>Not Started</b> |
 | v1.1.0 | Import expected item quantity | `excel_handler.py`, `excel_config_dialog.py` | <b>Not started</b> |
 | v1.1.1 | Show quatity warning to user | 	New `quantity_validator.py`, `main_window.py`, tests\ | <b>Not started</b> |
 | v1.2.0 | Delete wrong files (add review mode, overwrite filenames saved) |  | <b>Not started</b> |
 | v1.2.1 | (Auto numbering if without item number) |  | <b>Not started</b> |
 
 
-## Excel  comfiguration mapping
+<!-- ## Excel  comfiguration mapping
 
 Click **Configure product Excel** and choose an `.xlsx` workbook. In the configuration dialog:
 
 1. Select the worksheet from the dropdown.
 2. Enter ranges (e.g. `A7:A46` and `B7:B46`) **or** select contiguous vertical cells in the worksheet grid and click the corresponding **Use selected cells** button.
 3. Click **Validate ranges and preview mapping**. Check item codes and descriptions.
-4. Click **Use this mapping** to return to the PDF organizer.
+4. Click **Use this mapping** to return to the PDF organizer. -->
 
 <!-- Ranges can start on different rows but must have the same number of cells; entries are paired by position. Blank WBS/description pairs are skipped. Missing descriptions and duplicate codes are rejected. The visual worksheet preview is limited to the first 250 rows and 24 columns for performance; you can type any valid range manually.
 
