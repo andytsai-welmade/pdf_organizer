@@ -33,3 +33,4 @@ data/*
 
 # media
 images/
+*.zip

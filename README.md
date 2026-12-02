@@ -6,6 +6,25 @@
 
 One scanned PDF page becomes one output PDF, named from an Excel product database. For step-by-step instructions on using PDF Organizer,please refer to the [User Guide](./media/PDF_Organizer_User_Guide.pdf).
 
+
+
+## Download & Installation
+
+Download the latest Windows release from the
+[GitHub Releases](https://github.com/andytsai-welmade/pdf_organizer/releases/latest) page.
+
+1. Download the Windows ZIP package from the Assets section.
+2. Extract all files.
+3. Open the extracted PDF_Organizer folder.
+4. Run `PDF_Organizer.exe`.
+
+No Python installation is required.
+
+Do not delete or rename the accompanying dependency folder.
+Refer to the User Guide for detailed instructions.
+
+
+
 ## Project layout
 
 ```text
@@ -154,14 +173,14 @@ Existing output files are not silently overwritten. If you rename a previously e
 
 | Versions | Feature | Files to modify | Status |
 |---|---|---|---|
-| V1.0.1 | Create User_guide.pdf |  | <b>Done</b> |
-| v1.0.1 | Remember previous selected date | `main_window.py`: `save_and_continue()` | <b>Done</b> |
-| v1.0.1 | Modify filename in UI |  | <b>Done</b> |
-| v1.0.2 | Manage accident closes (close/open another file) after some saves | | <b>Not Started</b> |
-| v1.1 | Import expected item quantity | `excel_handler.py`, `excel_config_dialog.py` | <b>Not started</b> |
-| v1.1 | Show quatity warning to user | 	New `quantity_validator.py`, `main_window.py`, tests\ | <b>Not started</b> |
-| v1.2 | Delete wrong files (add review mode, overwrite filenames saved) |  | <b>Not started</b> |
-| v1.2 | (Auto numbering if without item number) |  | <b>Not started</b> |
+| V1.0.0 | Create User_guide.pdf |  | <b>Done</b> |
+| v1.0.0 | Remember previous selected date | `main_window.py`: `save_and_continue()` | <b>Done</b> |
+| v1.0.0 | Modify filename in UI |  | <b>Done</b> |
+| v1.0.1 | Manage accident closes (close/open another file) after some saves | | <b>Not Started</b> |
+| v1.1.0 | Import expected item quantity | `excel_handler.py`, `excel_config_dialog.py` | <b>Not started</b> |
+| v1.1.1 | Show quatity warning to user | 	New `quantity_validator.py`, `main_window.py`, tests\ | <b>Not started</b> |
+| v1.2.0 | Delete wrong files (add review mode, overwrite filenames saved) |  | <b>Not started</b> |
+| v1.2.1 | (Auto numbering if without item number) |  | <b>Not started</b> |
 
 
 ## Excel  comfiguration mapping
