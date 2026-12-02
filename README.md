@@ -154,9 +154,9 @@ Existing output files are not silently overwritten. If you rename a previously e
 
 | Versions | Feature | Files to modify | Status |
 |---|---|---|---|
-| V1.0.1 | Create User_guide.pdf |  | Pending |
-| v1.0.2 | Remember previous selected date | `main_window.py`: `save_and_continue()` | <b>Done</b> |
-| v1.0.2 | Modify filename in UI |  | <b>Done</b> |
+| V1.0.1 | Create User_guide.pdf |  | <b>Done</b> |
+| v1.0.1 | Remember previous selected date | `main_window.py`: `save_and_continue()` | <b>Done</b> |
+| v1.0.1 | Modify filename in UI |  | <b>Done</b> |
 | v1.0.2 | Manage accident closes (close/open another file) after some saves | | <b>Not Started</b> |
 | v1.1 | Import expected item quantity | `excel_handler.py`, `excel_config_dialog.py` | <b>Not started</b> |
 | v1.1 | Show quatity warning to user | 	New `quantity_validator.py`, `main_window.py`, tests\ | <b>Not started</b> |
