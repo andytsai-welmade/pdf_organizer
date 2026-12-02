@@ -169,7 +169,9 @@ Existing output files are not silently overwritten. If you rename a previously e
 | v1.0.0 | Remember previous selected date | `main_window.py`: `save_and_continue()` | <b>Done</b> |
 | v1.0.0 | Modify filename in UI |  | <b>Done</b> |
 | v1.0.1 | Manage accident closes (close/open another file) after some saves | | <b>Not Started</b> |
+| v1.0.1 | Error fix: shut down when too many page back. <br> Possible solution: Use page index mapping instead of memory, could be memory limit?? |  | <b>Not Started</b> |
 | v1.0.1 | Select starting/ending page for the PDF |  | <b>Not Started</b> |
+| v1.0.1 | Pop out close window warning once finished | | <b>Not Started</b> |
 | v1.1.0 | Import expected item quantity | `excel_handler.py`, `excel_config_dialog.py` | <b>Not started</b> |
 | v1.1.1 | Show quatity warning to user | 	New `quantity_validator.py`, `main_window.py`, tests\ | <b>Not started</b> |
 | v1.2.0 | Delete wrong files (add review mode, overwrite filenames saved) |  | <b>Not started</b> |
